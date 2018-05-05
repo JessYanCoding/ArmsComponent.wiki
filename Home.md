@@ -27,7 +27,7 @@
 ### 2.1 架构图一览
 
 ![ArmsComponentArchitecture](https://raw.githubusercontent.com/JessYanCoding/ArmsComponent/master/arts/ArmsComponentArchitecture.jpeg)
-<center><font color=gray>ArmsComponent 组件化架构图</font></center>
+<p align="center"><font color=gray>ArmsComponent 组件化架构图</font></p> 
 
 <a name="2.2"></a>
 ### 2.2 架构图详解
@@ -160,7 +160,7 @@ android {
 第二种组件之间的自定义类和自定义方法的调用要稍微复杂点, 需要 **ARouter** 配合架构中的 公共服务(**CommonService**) 实现, 主要流程在 [公共服务(**2.2.3.2**)](#2.2.3.2) 中已有介绍, 这里我画了个示意图, 以便大家更好理解
 
 ![Router](https://raw.githubusercontent.com/JessYanCoding/ArmsComponent/master/arts/Router.jpeg)
-<center><font color=gray>跨组件通信示意图</font></center>
+<p align="center"><font color=gray>跨组件通信示意图</font></p> 
 
 此种服务提供方式叫作 **接口下沉**, 看图的同时请配合阅读 [公共服务(**2.2.3.2**)](#2.2.3.2) 中的主要流程便于理解
 
