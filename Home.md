@@ -4,6 +4,7 @@
 * 沟通交流群: [ ![QQ-Group](https://img.shields.io/badge/QQ群-301733278-orange.svg?style=flat-square) ](https://shang.qq.com/wpa/qunwpa?idkey=1a5dc5e9b2e40a780522f46877ba243eeb64405d42398643d544d3eec6624917)
 
 * [一键搭建整体组件架构, 让您体验纯傻瓜式的组件化开发 (**开发神器, 不看后悔!**)](https://github.com/JessYanCoding/ArmsComponent-Template)
+* [常见 Issues](https://github.com/JessYanCoding/ArmsComponent/wiki/Issues)
 * [ArmsComponent 依赖于 MVPArms, 学习好 MVPArms 才有利于使用 ArmsComponent](https://github.com/JessYanCoding/MVPArms/wiki)
 
 
