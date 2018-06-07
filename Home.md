@@ -294,6 +294,8 @@ android {
 **Tag** 的命名规则为 **组件名** + **页面名** + **动作**, 
 比如需要使用 **AndroidEventBus** 通知订单组件的订单详情页进行刷新, 可以将这个刷新方法的 **Tag** 命名为 **"order/OrderDetailActivity/refresh"**
 
+> **Tips: 基础库中的 EventBusHub 仅用来存放需要跨组件通信的 Tag, 如果只想在组件内使用 AndroidEventBus 进行通信, 那就让组件自行管理 Tag**
+
 <a name="3.6"></a>
 ### 3.6 在项目中使用多个不同的域名
 在项目中, 有 **知乎** 、**干货集中营**、**稀土掘金** 三个模块, 这三个模块网络接口的域名都不一样, 但是在项目中却可以统一使用框架提供的同一个 **Retrofit** 进行网络请求, 这是怎么做到的呢? 这是采用本人的另一个库 [RetrofitUrlManager](https://github.com/JessYanCoding/RetrofitUrlManager), 它可以使 **Retrofit** 同时支持多个 **BaseUrl** 以及动态改变 **BaseUrl**
